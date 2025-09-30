@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа — ElectroStore</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a href="index.html" class="logo">ElectroStore</a>
+        <nav aria-label="Основная навигация">
+            <ul class="nav-list">
+                <li><a class="nav-link" href="index.html">Главная</a></li>
+                <li><a class="nav-link" href="products.html">Каталог</a></li>
+                <li><a class="nav-link" href="gallery.html">Галерея</a></li>
+                <li><a class="nav-link" href="about.html">О нас</a></li>
+                <li><a class="nav-link" href="contact.html">Контакты</a></li>
+                <li><a class="nav-link nav-link--active" href="cart.html">Корзина</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section>
+        <div class="container">
+            <span class="badge">Шаг 2 · Оформление</span>
+            <h1 class="section-heading">Детали доставки и оплаты</h1>
+            <!-- <p class="section-tagline">Все поля расположены в сетке, чтобы на любом устройстве форма оставалась компактной и читабельной.</p> -->
+            <br>
+            <br>
+            <form class="surface form-grid">
+                <div class="form-field">
+                    <label for="fullname">ФИО</label>
+                    <input id="fullname" type="text" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-field">
+                    <label for="address">Адрес доставки</label>
+                    <input id="address" type="text" placeholder="Город, улица, дом" required>
+                </div>
+                <div class="form-field">
+                    <label for="payment">Способ оплаты</label>
+                    <select id="payment">
+                        <option>Оплата картой онлайн</option>
+                        <option>Наложенный платеж</option>
+                        <option>Безналичный расчет для юр. лиц</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="card">Номер карты</label>
+                    <input id="card" type="text" placeholder="XXXX XXXX XXXX XXXX" pattern="[0-9 ]{19}">
+                </div>
+                <div class="form-field">
+                    <label for="comment">Комментарий курьеру</label>
+                    <textarea id="comment" rows="4" placeholder="Например, звоните за 30 минут"></textarea>
+                </div>
+                <button type="submit" class="btn">Подтвердить заказ</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>ElectroStore © 2025. Оформление заказа.</p>
+</footer>
+</body>
+</html>
